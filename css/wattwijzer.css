@@ -1,0 +1,54 @@
+:root {
+    --primary-color: #005270;
+    --accent-color: #ffd800;
+    --ww-white-color: #f4fafc;
+
+    --font-title: "Monserrat", "sans-serif";
+    --font-body: "Garet", "sans-serif";
+}
+
+.ww-primary-bg {
+    background-color: var(--primary-color)
+}
+
+.ww-accent-text {
+    color: var(--accent-color)
+}
+
+.ww-black-text {
+    color: black;
+}
+
+.ww-white-text {
+    color: var(--ww-white-color);
+}
+
+.ww-white-bg {
+    background-color: var(--ww-white-color);
+}
+
+.ww-title {
+    font: var(--font-title);
+    font-size: 15rem;
+}
+
+.ww-body {
+    font: var(--font-body)
+}
+
+.ww-horizontal {
+    display: flex;
+    flex-direction: row;
+}
+
+.ww-demo {
+    height: 90dvh;
+    width: 25dvw;
+}
+
+.ww-border {
+    border-style: solid;
+    border-radius: 20px;
+    border-color: black;
+    border-width: 3px;
+}
