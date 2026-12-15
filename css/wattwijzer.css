@@ -2,6 +2,7 @@
     --primary-color: #005270;
     --accent-color: #ffd800;
     --ww-white-color: #f4fafc;
+    --ww-dark-white-color: #eaeff1;
 
     --font-title: "Monserrat", "sans-serif";
     --font-body: "Garet", "sans-serif";
@@ -27,13 +28,43 @@
     background-color: var(--ww-white-color);
 }
 
-.ww-title {
+.ww-title1 {
     font: var(--font-title);
     font-size: 15rem;
 }
 
-.ww-body {
-    font: var(--font-body)
+.ww-title2 {
+    font: var(--font-title);
+    font-size: 10rem;
+    padding-bottom: 2.5rem;
+}
+
+.ww-title2::before {
+    content: "";
+    width: 13rem;
+    height: 2.5rem;
+    background-color: var(--primary-color);
+    position: absolute;
+    margin-top: 11rem;
+}
+
+.ww-title3 {
+    font: var(--font-title);
+    font-size: 4rem;
+    padding-bottom: 2rem;
+}
+
+.ww-title3::before {
+    content: "";
+    width: 5rem;
+    height: 1rem;
+    background-color: var(--primary-color);
+    position: absolute;
+    margin-top: 4.5rem;
+}
+
+.ww-body-text {
+    font-size: 3rem;
 }
 
 .ww-horizontal {
@@ -51,4 +82,22 @@
     border-radius: 20px;
     border-color: black;
     border-width: 3px;
+}
+
+.ww-quote {
+    color: var(--primary-color);
+    font-size: 10rem;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.ww-box {
+    border-style: solid;
+    border-width: 3px;
+    border-color: var(--ww-dark-white-color);
+    border-radius: 20px;
+    padding: 1rem;
+}
+
+.ww-big-number {
+    font-size: 10rem;
 }
