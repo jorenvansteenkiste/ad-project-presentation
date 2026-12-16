@@ -5,13 +5,26 @@
 
 ## Voorstelling (p1 - Aaron)
 ### 1. Titel
-testpush
+Goedemiddag investeerders, Wij zijn WatWijzer. Zoals onze naam al verklapt, maken wij mensen wijzer over hun energieverbruik: We tonen hen hoeveel watt ze verbruiken en helpen hen om daar slimmer mee om te gaan.
+
 ### 2. Onze vraag
+- Opstartfase
+- Totaal 270 000 
+- Deels van eigen inbreng, vriende/familie, en VLAIO 
+- Overig bedrag -> investeerders 
+- €191 000 voor 29% 
+- Tegen 3 jaar €573 000
 
 ### 3. Het Team
-- na de launch blijven er maar 2 mensen meer aan boord
+- Sterk oprichtersteam met 6
+- [personen overlopen]
+- 3 maanden samen voor de launch, daarna met 2 verder
 
 ### 4. Onze missie
+- De kern: "voor elk huishouden een toegankelijke manier aanbieden om hun energieverbruik op te volgen en te optimaliseren'
+- Vandaag energiefactuur = black box
+
+"Hoe we deze black box omtoveren tot een glashelder inzicht, zie je meteen in onze demo!"
 
 ## Demo (p2 - Joren)
 ### 5. Demo
