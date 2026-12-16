@@ -8,6 +8,10 @@
     --font-body: "Garet", "sans-serif";
 }
 
+p, li {
+    line-height: 110%;
+}
+
 .ww-primary-bg {
     background-color: var(--primary-color)
 }
@@ -50,8 +54,8 @@
 
 .ww-title3 {
     font: var(--font-title);
-    font-size: 4rem;
-    padding-bottom: 2rem;
+    font-size: 5rem;
+    padding-bottom: 3rem;
 }
 
 .ww-title3::before {
@@ -60,11 +64,11 @@
     height: 1rem;
     background-color: var(--primary-color);
     position: absolute;
-    margin-top: 4rem;
+    margin-top: 5rem;
 }
 
 .ww-body-text {
-    font-size: 3rem;
+    font-size: 4rem;
 }
 
 .ww-horizontal {
