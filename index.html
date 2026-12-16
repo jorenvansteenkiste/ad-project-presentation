@@ -1,4 +1,9 @@
 <!DOCTYPE html>
+
+<!-- TODO:
+    make QR code with correct IP adress for the public demo
+-->
+
 <html lang="dutch">
     <head>
         <title>Wattwijzer</title>
@@ -22,6 +27,15 @@
 
                 <!-- how much money do we need? -->
                 <section class="ww-white-bg">
+                    <header>
+                        <div class="wrap">
+                            <h2 class="ww-title2 ww-black-text alignleft"><strong>Financiëringsbehoefte</strong></h2>
+                        </div>
+                    </header>
+                    <div class="wrap">
+                        <p class="ww-big-number ww-body-text ww-black-text"><strong>€191.000</strong></p>
+                        <p class="ww-body-text">voor <strong>29%</strong> van ons bedrijf</p>
+                    </div>
                     <footer class="ww-primary-bg" style="height: 15dvh; animation: none">
                         <img class="alignright" src="images/logo-small.svg" style="height: 10rem;"></img>
                     </footer>
@@ -191,7 +205,7 @@
                     </footer>
                 </section>
 
-                <!-- TODO: animation for each competitor -->
+                <!-- TODO: animation for each competitor? -->
                 <!-- competition -->
                 <section class="ww-white-bg">
                     <header>
@@ -292,17 +306,51 @@
                 </section>
 
                 <!-- financial plan -->
+                <section class="ww-white-bg aligncenter">
+                    <div class="wrap">
+                        <h1 class="ww-title1 ww-black-text"><strong>Financiëel plan</strong></h1>
+                    </div>
+                    <footer class="ww-primary-bg" style="height: 15dvh; animation: none">
+                        <img class="alignright" src="images/logo-small.svg" style="height: 10rem; animation: none;"></img>
+                    </footer>
+                </section>
 
                 <!-- costs -->
+                <!-- realistic scenario -->
                 <section class="ww-white-bg">
                     <header>
                         <div class="wrap">
-                            <h2 class="ww-title2 ww-black-text"><strong>Kosten</strong></h2>
+                            <h2 class="ww-title2 ww-black-text"><strong>Kosten: Realistisch</strong></h2>
                         </div>
                     </header>
 
                     <div class="wrap">
-                        
+                        <ul class="grid features" style="padding-bottom: 2rem;">
+                            <li class="column" style="gap: 0.5rem">
+                                <h3 class="ww-title3 ww-black-text" style="font-size: 4rem;"><strong>Vaste kosten</strong></h3>
+                                <p class="ww-body-text">
+                                    <strong>€400.800:</strong> personeel<br>
+                                    <strong>€4.920:</strong> afschrijvingen<br>
+                                    <strong>€5.400</strong> investeringen<br>
+                                    <strong>€30.100:</strong> overige kosten
+                                </p>
+                            </li>
+                            <li class="column" style="gap: 0.5rem">
+                                <h3 class="ww-title3 ww-black-text" style="font-size: 4rem;"><strong>Variabele kosten</strong></h3>
+                                <p class="ww-body-text">
+                                    <strong>€336.000:</strong> marketing<br>
+                                    <strong>€13.448:</strong> AI<br>
+                                    <strong>€20.898:</strong> hosting en data<br>
+                                    <strong>€26.948:</strong> betaalprovider<br>
+                                    <strong>€4.180:</strong> customer support
+                                </p>
+                            </li>
+                        </ul>
+                        <ul class="grid features">
+                            <li class="column">
+                                <p class="ww-body-text ww-black-text" style="font-size: 6rem;"><strong>= €837.294</strong></p>
+                            </li>
+                        </ul>
                     </div>
 
                     <footer class="ww-primary-bg" style="height: 15dvh; animation: none">
@@ -329,7 +377,7 @@
                         <div class="grid vertical-align">
                             <div class="column">
                                 <pre class="ww-body-text" style="line-height: 110%;">Email: demo@wattwijzer.be
-Password: undefined</pre>
+Password: demo</pre>
                             </div>
                             <div class="column">
                                 <img src="images/demo-qr.gif" class="ww-border" style="height: 25rem; width: 25rem;"></img>
