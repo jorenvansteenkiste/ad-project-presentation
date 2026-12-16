@@ -39,38 +39,55 @@ p, li {
 
 .ww-title2 {
     font: var(--font-title);
-    font-size: 10rem;
-    padding-bottom: 2.5rem;
+    font-size: 8.5rem;
+    line-height: 1.1;
+    padding-bottom: 0;
 }
 
-.ww-title2::before {
+.ww-title2::after {
     content: "";
-    width: 13rem;
-    height: 2.5rem;
+    display: block;
+    width: 12rem;
+    height: 1.5rem;
     background-color: var(--primary-color);
-    position: absolute;
-    margin-top: 11rem;
+    margin-top: 1.2rem;
 }
 
 .ww-title3 {
     font: var(--font-title);
-    font-size: 5rem;
-    padding-bottom: 3rem;
+    font-size: 4.5rem;
+    line-height: 1.15;
+    padding-bottom: 0;
+    margin-bottom: 1.2rem;
 }
 
-.ww-title3::before {
+.ww-title3::after {
     content: "";
+    display: block;
     width: 5rem;
-    height: 1rem;
+    height: 0.8rem;
     background-color: var(--primary-color);
-    position: absolute;
-    margin-top: 5rem;
+    margin-top: 0.8rem;
 }
 
-.ww-title3-noline {
-    font: var(--font-title);
-    font-size: 6rem;
-    padding-bottom: 3rem;
+#webslides section:has(> header) {
+    padding-top: 17rem;
+    padding-bottom: 16dvh;
+}
+
+.flexblock.features li {
+    padding: 1.4rem 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.flexblock.features .ww-title3 {
+    font-size: 3.2rem !important;
+    margin-bottom: 0.8rem;
+}
+
+.flexblock.features .ww-body-text {
+    font-size: 2.3rem;
+    margin-bottom: 0.6rem;
 }
 
 .ww-body-text {
