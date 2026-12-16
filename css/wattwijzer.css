@@ -67,6 +67,12 @@ p, li {
     margin-top: 5rem;
 }
 
+.ww-title3-noline {
+    font: var(--font-title);
+    font-size: 6rem;
+    padding-bottom: 3rem;
+}
+
 .ww-body-text {
     font-size: 4rem;
 }
