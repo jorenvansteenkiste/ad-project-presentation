@@ -6,6 +6,7 @@
 ### 2. Onze vraag
 
 ### 3. Het Team
+- na de launch blijven er maar 2 mensen meer aan boord
 
 ### 4. Onze missie
 
@@ -28,7 +29,7 @@
 ## Risico's (p4)
 ### 12. Risico's
 
-## Financiëel plan (p5)
+## Financiëel plan deel 1 (p5)
 ### 13. Financiëel plan
 
 ### 14. Business plan
@@ -37,7 +38,8 @@
 
 ### 16. Winst
 
-### 17. Break-even (p6)
+## Financiëel plan deel 2 (p6)
+### 17. Break-even
 
 ### 18. Financiëringsmix
 
