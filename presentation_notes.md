@@ -1,6 +1,6 @@
 # Wattwijzer
 
-## Voorstelling
+## Voorstelling (p1)
 ### 1. Titel
 
 ### 2. Onze vraag
@@ -9,10 +9,10 @@
 
 ### 4. Onze missie
 
-## Demo
+## Demo (p2 - Joren)
 ### 5. Demo
 
-## Marktonderzoek
+## Marktonderzoek (p3)
 ### 6. De klant
 
 ### 7. Marktpotentieel
@@ -25,10 +25,10 @@
 
 ### 11. Concurrentie - Positioning graph
 
-## Risico's
+## Risico's (p4)
 ### 12. Risico's
 
-## Financiëel plan
+## Financiëel plan (p5)
 ### 13. Financiëel plan
 
 ### 14. Business plan
@@ -37,13 +37,13 @@
 
 ### 16. Winst
 
-### 17. Break-even
+### 17. Break-even (p6)
 
 ### 18. Financiëringsmix
 
 ### 19. Onze vraag
 
-## Publieke demo
+## Publieke demo (p4)
 ### 20. Publieke demo
 
 ## Afsluiter
