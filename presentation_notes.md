@@ -1,5 +1,8 @@
 # Wattwijzer
 
+<!-- TODO: voorbereiding demo: db wipen en alles opnieuw genereren -->
+<!-- TODO: contract voorbereiden -->
+
 ## Voorstelling (p1)
 ### 1. Titel
 
@@ -12,6 +15,37 @@
 
 ## Demo (p2 - Joren)
 ### 5. Demo
+
+#### Landingspagina
+
+#### Login
+- itsme integratie
+- inloggen met jan@wattwijzer.be W@ttw1jzerDem0
+
+#### Dashboard
+- meldingen
+- grafieken voor elektriciteit, gas en water
+- meter voor doel
+- filters
+- detailview grafieken
+- meerdere huishoudens
+
+#### Instellingen
+- opties kort bespreken
+- contract uploaden
+- community data -> privacy is belangrijk
+
+#### Community
+- ranking
+- community info
+- grafieken en detailview
+
+#### Advies
+- tip van de dag
+- disclaimer over onze AI availability -> wordt opgelost
+- vraag stellen
+- contracten
+
 
 ## Marktonderzoek (p3)
 ### 6. De klant
