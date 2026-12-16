@@ -3,7 +3,7 @@
 <!-- TODO: voorbereiding demo: db wipen en alles opnieuw genereren -->
 <!-- TODO: contract voorbereiden -->
 
-## Voorstelling (p1)
+## Voorstelling (p1 - Aaron)
 ### 1. Titel
 testpush
 ### 2. Onze vraag
