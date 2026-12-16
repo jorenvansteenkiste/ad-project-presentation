@@ -76,7 +76,7 @@ Goedemiddag investeerders, Wij zijn WatWijzer. Zoals onze naam al verklapt, make
 ## Risico's (p4 - Dayvid)
 ### 12. Risico's
 
-## Financiëel plan deel 1 (p5)
+## Financiëel plan deel 1 (p5 - Guillaume)
 ### 13. Financiëel plan
 
 ### 14. Business plan
