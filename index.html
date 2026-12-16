@@ -340,7 +340,7 @@
                 <!-- costs -->
                 <!-- realistic scenario, 3 years -->
                 <!-- omzet per klant vermelden -->
-                <section class="ww-white-bg">
+                <section id="costs-overview-start" class="ww-white-bg ww-costs-slide">
                     <header>
                         <div class="wrap">
                             <h2 class="ww-title2 ww-black-text"><strong>Kosten</strong></h2>
@@ -351,16 +351,16 @@
                     <div class="wrap">
                         <ul class="grid features" style="padding-bottom: 2rem;">
                             <li class="column" style="gap: 0.5rem">
-                                <h3 class="ww-title3 ww-black-text" style="font-size: 4rem;"><strong>Vaste kosten</strong></h3>
+                                <h3 class="ww-title3 ww-black-text"><strong>Vaste kosten</strong></h3>
                                 <p class="ww-body-text">
-                                    <strong>€400.800:</strong> personeel<br>
+                                    <strong>€399.500:</strong> <a class="ww-black-text" href="#costs-personnel-detail" data-slide="costs-personnel-detail">personeel (klik voor detail)</a><br>
                                     <strong>€4.920:</strong> afschrijvingen<br>
                                     <strong>€5.400</strong> investeringen<br>
                                     <strong>€30.100:</strong> overige kosten
                                 </p>
                             </li>
                             <li class="column" style="gap: 0.5rem">
-                                <h3 class="ww-title3 ww-black-text" style="font-size: 4rem;"><strong>Variabele kosten</strong></h3>
+                                <h3 class="ww-title3 ww-black-text"><strong>Variabele kosten</strong></h3>
                                 <p class="ww-body-text">
                                     <strong>€336.000:</strong> marketing<br>
                                     <strong>€13.448:</strong> AI<br>
@@ -370,11 +370,137 @@
                                 </p>
                             </li>
                         </ul>
+                        <p class="ww-body-text ww-black-text ww-cost-total aligncenter"><strong>= €841.394</strong></p>
+                    </div>
+
+                    <footer class="ww-primary-bg" style="height: 15dvh; animation: none">
+                        <img class="alignright" src="images/logo-small.svg" style="height: 10rem; animation: none;"></img>
+                    </footer>
+                </section>
+
+                <section id="costs-personnel-detail" class="ww-white-bg ww-costs-slide">
+                    <header>
+                        <div class="wrap">
+                            <h2 class="ww-title2 ww-black-text"><strong>Kosten: personeel</strong></h2>
+                        </div>
+                    </header>
+
+                    <div class="wrap">
                         <ul class="grid features">
-                            <li class="column">
-                                <p class="ww-body-text ww-black-text" style="font-size: 6rem;"><strong>= €837.294</strong></p>
+                            <li class="column" style="gap: 0.5rem">
+                                <h3 class="ww-title3 ww-black-text"><strong>Tijdens launch</strong></h3>
+                                <p class="ww-body-text"><strong>6 founders:</strong> €3.625 per persoon / maand<br><strong>Totaal: €21.750 per maand</strong></p>
+                            </li>
+                            <li class="column" style="gap: 0.5rem">
+                                <h3 class="ww-title3 ww-black-text"><strong>Na launch</strong></h3>
+                                <p class="ww-body-text"><strong>2 founders:</strong> €3.988 per persoon / maand</p>
+                                <p class="ww-body-text"><strong>Parttime freelancer:</strong> €1.950 per maand</p>
+                                <p class="ww-body-text"><strong>Totaal: €9.926 per maand</strong></p>
                             </li>
                         </ul>
+                    </div>
+
+                    <footer class="ww-primary-bg" style="height: 15dvh; animation: none">
+                        <img class="alignright" src="images/logo-small.svg" style="height: 10rem; animation: none;"></img>
+                    </footer>
+                </section>
+
+                <section id="costs-overview-after-personnel" class="ww-white-bg ww-costs-slide">
+                    <header>
+                        <div class="wrap">
+                            <h2 class="ww-title2 ww-black-text"><strong>Kosten</strong></h2>
+                            <p class="ww-body-text">over 3 jaar</p>
+                        </div>
+                    </header>
+
+                    <div class="wrap">
+                        <ul class="grid features" style="padding-bottom: 2rem;">
+                            <li class="column" style="gap: 0.5rem">
+                                <h3 class="ww-title3 ww-black-text"><strong>Vaste kosten</strong></h3>
+                                <p class="ww-body-text">
+                                    <strong>€399.500:</strong> personeel<br>
+                                    <strong>€4.920:</strong> afschrijvingen<br>
+                                    <strong>€5.400</strong> investeringen<br>
+                                    <strong>€30.100:</strong> overige kosten
+                                </p>
+                            </li>
+                            <li class="column" style="gap: 0.5rem">
+                                <h3 class="ww-title3 ww-black-text"><strong>Variabele kosten</strong></h3>
+                                <p class="ww-body-text">
+                                    <strong>€336.000:</strong> <a class="ww-black-text" href="#costs-marketing-detail" data-slide="costs-marketing-detail">marketing (klik voor detail)</a><br>
+                                    <strong>€13.448:</strong> AI<br>
+                                    <strong>€20.898:</strong> hosting en data<br>
+                                    <strong>€26.948:</strong> betaalprovider<br>
+                                    <strong>€4.180:</strong> customer support
+                                </p>
+                            </li>
+                        </ul>
+                        <p class="ww-body-text ww-black-text ww-cost-total aligncenter"><strong>= €841.394</strong></p>
+                    </div>
+
+                    <footer class="ww-primary-bg" style="height: 15dvh; animation: none">
+                        <img class="alignright" src="images/logo-small.svg" style="height: 10rem; animation: none;"></img>
+                    </footer>
+                </section>
+
+                <section id="costs-marketing-detail" class="ww-white-bg ww-costs-slide">
+                    <header>
+                        <div class="wrap">
+                            <h2 class="ww-title2 ww-black-text"><strong>Kosten: marketing</strong></h2>
+                        </div>
+                    </header>
+
+                    <div class="wrap">
+                        <p class="ww-body-text aligncenter"><strong>Voorstel: verdeling van €336.000 over 3 jaar</strong></p>
+                        <ul class="ww-body-text">
+                            <li><strong>Fysieke advertenties:</strong> 10% (€33.600); CPL €20-50</li>
+                            <li><strong>Sociale media:</strong> 40% (€134.400); CPL €3-10</li>
+                            <li><strong>SEO:</strong> 5% (€16.800); CPL €2</li>
+                            <li><strong>SEA (Google Ads):</strong> 25% (€84.000); CPL €10-30</li>
+                            <li><strong>Referenties:</strong> 20% (€67.200); CPL €5-15</li>
+                        </ul>
+                        <p class="ww-body-text aligncenter"><small>De percentages zijn een voorlopig voorstel en moeten nog door het team worden bevestigd.</small></p>
+                        <p class="ww-body-text aligncenter">
+                            <a class="ww-black-text" href="#costs-overview-after-marketing" data-slide="costs-overview-after-marketing">Terug naar het volledige kostenoverzicht</a>
+                        </p>
+                    </div>
+
+                    <footer class="ww-primary-bg" style="height: 15dvh; animation: none">
+                        <img class="alignright" src="images/logo-small.svg" style="height: 10rem; animation: none"></img>
+                    </footer>
+                </section>
+
+                <section id="costs-overview-after-marketing" class="ww-white-bg ww-costs-slide">
+                    <header>
+                        <div class="wrap">
+                            <h2 class="ww-title2 ww-black-text"><strong>Kosten</strong></h2>
+                            <p class="ww-body-text">over 3 jaar</p>
+                        </div>
+                    </header>
+
+                    <div class="wrap">
+                        <ul class="grid features" style="padding-bottom: 2rem;">
+                            <li class="column" style="gap: 0.5rem">
+                                <h3 class="ww-title3 ww-black-text"><strong>Vaste kosten</strong></h3>
+                                <p class="ww-body-text">
+                                    <strong>€399.500:</strong> personeel<br>
+                                    <strong>€4.920:</strong> afschrijvingen<br>
+                                    <strong>€5.400</strong> investeringen<br>
+                                    <strong>€30.100:</strong> overige kosten
+                                </p>
+                            </li>
+                            <li class="column" style="gap: 0.5rem">
+                                <h3 class="ww-title3 ww-black-text"><strong>Variabele kosten</strong></h3>
+                                <p class="ww-body-text">
+                                    <strong>€336.000:</strong> marketing<br>
+                                    <strong>€13.448:</strong> AI<br>
+                                    <strong>€20.898:</strong> hosting en data<br>
+                                    <strong>€26.948:</strong> betaalprovider<br>
+                                    <strong>€4.180:</strong> customer support
+                                </p>
+                            </li>
+                        </ul>
+                        <p class="ww-body-text ww-black-text ww-cost-total aligncenter"><strong>= €841.394</strong></p>
                     </div>
 
                     <footer class="ww-primary-bg" style="height: 15dvh; animation: none">
