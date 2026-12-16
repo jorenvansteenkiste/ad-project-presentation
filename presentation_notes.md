@@ -5,7 +5,7 @@
 
 ## Voorstelling (p1)
 ### 1. Titel
-
+testpush
 ### 2. Onze vraag
 
 ### 3. Het Team
@@ -47,7 +47,7 @@
 - contracten
 
 
-## Marktonderzoek (p3)
+## Marktonderzoek (p3 - Yoran)
 ### 6. De klant
 
 ### 7. Marktpotentieel
@@ -60,7 +60,7 @@
 
 ### 11. Concurrentie - Positioning graph
 
-## Risico's (p4)
+## Risico's (p4 - Dayvid)
 ### 12. Risico's
 
 ## Financiëel plan deel 1 (p5)
@@ -79,7 +79,7 @@
 
 ### 19. Onze vraag
 
-## Publieke demo (p4)
+## Publieke demo (p4 - Dayvid)
 ### 20. Publieke demo
 
 ## Afsluiter
