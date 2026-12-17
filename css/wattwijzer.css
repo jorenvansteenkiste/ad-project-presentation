@@ -75,7 +75,7 @@ p, li {
     padding-bottom: 16dvh;
 }
 
-.flexblock.features li {
+/* .flexblock.features li {
     padding: 1.4rem 1.8rem;
     margin-bottom: 2rem;
 }
@@ -88,7 +88,7 @@ p, li {
 .flexblock.features .ww-body-text {
     font-size: 2.3rem;
     margin-bottom: 0.6rem;
-}
+} */
 
 .ww-body-text {
     font-size: 4rem;
