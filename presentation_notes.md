@@ -89,31 +89,31 @@ Goedemiddag investeerders, Wij zijn WatWijzer. Zoals onze naam al verklapt, make
 ## Financiëel plan deel 1 (p5 - Guillaume)
 ### 13. Financiëel plan
 Financieel plan
--alles berekend op basis van 3 verschillende groei scenario’s: optimistisch, pessimistisch, realistisch
+- alles berekend op basis van 3 verschillende groei scenario’s: optimistisch, pessimistisch, realistisch
 
 Business plan
--wat kunnen wij de klant aanbieden?;
--subscription model gekozen, 2 tiers (basic & pro), voor meer recurring revenue (zorgt voor stabiliteit)
--klant krijg tot honderden euro’s terug
--meest effectieve verdienmodel met hoogste mediaan van profit margin uit studies (BigIdeasDB), 68,6% margin
+- wat kunnen wij de klant aanbieden?;
+- subscription model gekozen, 2 tiers (basic & pro), voor meer recurring revenue (zorgt voor stabiliteit)
+- klant krijg tot honderden euro’s terug
+- meest effectieve verdienmodel met hoogste mediaan van profit margin uit studies (BigIdeasDB), 68,6% margin
 
 Kosten
--grootste zorg, maar uiteindelijk ok
--totale kosten berekend voor 3 jaar
--vaste kosten = grootste kosten:
+- grootste zorg, maar uiteindelijk ok
+- totale kosten berekend voor 3 jaar
+- vaste kosten = grootste kosten:
  Personeel -> eerst volledig founderteam van 6. Vanaf maand 4 maar 2 ervaren software engineers. + freelancer voor AI en development expertise.
 Freelancer werkt 2 dagen -> 3 dagen -> dagen 4. (Dus werkdagen groeien samen met bedrijf)
 2 software engineers loon = gemiddeld 3988 euro per maand kost
 Daardoor komen we op een bedrag van 400.800
 
 Kosten marketing:
--percentages en verdelingen aanpasbaar, maar naar schatting meest effectief
+- percentages en verdelingen aanpasbaar, maar naar schatting meest effectief
 
 Winst
--Annual recurring revenue: 439.913, vooral door abonnementen business model.
--churn: hopelijk zo laag mogelijk, maar schatting uit data en intuïtie = 2%
--Customer Acquisition Cost: 60, vooral door uitgebreide marketing plannen
--lifetime value: 350, gemiddelde levensduur 54,1 maanden
+- Annual recurring revenue: 439.913, vooral door abonnementen business model.
+- churn: hopelijk zo laag mogelijk, maar schatting uit data en intuïtie = 2%
+- Customer Acquisition Cost: 60, vooral door uitgebreide marketing plannen
+- lifetime value: 350, gemiddelde levensduur 54,1 maanden
 
 ### 14. Business plan
 
