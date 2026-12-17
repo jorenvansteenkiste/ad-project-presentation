@@ -101,7 +101,5 @@ Goedemiddag investeerders, Wij zijn WatWijzer. Zoals onze naam al verklapt, make
 
 ### 19. Onze vraag
 
-## Publieke demo (p4 - Dayvid)
-
-## Afsluiter
+## Afsluiter (p4 - Dayvid)
 ### 20. Onze vraag
