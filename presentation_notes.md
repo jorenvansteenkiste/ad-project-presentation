@@ -28,6 +28,7 @@ Goedemiddag investeerders, Wij zijn WatWijzer. Zoals onze naam al verklapt, make
 
 ## Demo (p2 - Joren)
 ### 5. Demo
+- responsive design, werkt ook op mobile
 
 #### Landingspagina
 
