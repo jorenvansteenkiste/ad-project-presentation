@@ -78,9 +78,12 @@ Goedemiddag investeerders, Wij zijn WatWijzer. Zoals onze naam al verklapt, make
 1. - assistent is hulpmiddel
    - ai suggesties zijn informatief
    - werking intern opvolgen en bijsturen
-2. Ten tweede: een datalek. Verbruiksdata zijn persoonlijker dan ze op het eerste gezicht lijken — je kan er bijvoorbeeld uit afleiden wanneer iemand thuis is of op vakantie. Daarom werken we met strenge autorisatie zodat elke gebruiker enkel zijn eigen gegevens kan zien, versleutelen we de data en laten we jaarlijks een externe security-audit van € 3.000 uitvoeren. Mocht er toch iets mislopen, dan hebben we een duidelijk incidentplan volgens GDPR en een cyberverzekering voorzien.
-
-3. Tot slot: hardwarefalen, waardoor het platform onbereikbaar zou zijn. Dat vangen we op met frequente, automatische back-ups op aparte hardware — hiervoor hebben we een eigen back-upserver van € 1.200 opgenomen in onze startinvesteringen — zodat we bij een storing snel kunnen herstellen.
+2. - Kan je zien wanneer iemand thuis zou zijn of niet => strenge authorisatie
+   - data versleuteling + jaarlijkse security-audit 3K euro
+   - cyberverzekering
+3. - frequente backups, apparte hardware
+   -  backup-server 1200 euro (startinvesteringen)
+   -  snelle herstelling
 
 ## Financiëel plan deel 1 (p5 - Guillaume)
 ### 13. Financiëel plan
