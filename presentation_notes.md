@@ -102,8 +102,6 @@ Goedemiddag investeerders, Wij zijn WatWijzer. Zoals onze naam al verklapt, make
 ### 19. Onze vraag
 
 ## Publieke demo (p4 - Dayvid)
-### 20. Publieke demo
-Nu kunnen jullie de QR-code scannen om zelf een eerste blik op ons product te werpen — de inloggegevens staan links op het scherm.
 
 ## Afsluiter
-### 21. Onze vraag
+### 20. Onze vraag
